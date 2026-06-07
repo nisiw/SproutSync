@@ -1,0 +1,245 @@
+:root {
+	--ss-bg: #fcf9f8;
+	--ss-page-bg: #fcf9f8;
+	--ss-surface: #ffffff;
+	--ss-surface-soft: #f0eded;
+	--ss-surface-muted: #eef4ee;
+	--ss-text: #1d2f27;
+	--ss-text-soft: #414844;
+	--ss-muted: #626b64;
+	--ss-primary: #012d1d;
+	--ss-primary-soft: #1b4332;
+	--ss-accent: #cee9d3;
+	--ss-line: #d5dbd4;
+	--ss-shadow: rgba(1, 45, 29, 0.12);
+	--ss-danger-bg: #fff0f0;
+	--ss-danger: #c83c3c;
+	color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+	--ss-bg: #000000;
+	--ss-page-bg: #000000;
+	--ss-surface: #06100b;
+	--ss-surface-soft: #071f14;
+	--ss-surface-muted: #0b2c1d;
+	--ss-text: #e7f5ea;
+	--ss-text-soft: #d8f5de;
+	--ss-muted: #9fb3a5;
+	--ss-primary: #d8f5de;
+	--ss-primary-soft: #84b894;
+	--ss-accent: #0b3d29;
+	--ss-line: #123b28;
+	--ss-shadow: rgba(0, 0, 0, 0.68);
+	--ss-danger-bg: #2b0808;
+	--ss-danger: #ff8c8c;
+	color-scheme: dark;
+}
+
+html {
+	background: var(--ss-bg);
+}
+
+body {
+	background: var(--ss-bg);
+	color: var(--ss-text);
+}
+
+body,
+.page,
+.app-shell,
+main,
+.bg-background,
+[class*="bg-background"] {
+	transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.ss-themed,
+.page,
+.app-shell {
+	background: var(--ss-page-bg);
+	color: var(--ss-text);
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .page,
+:root[data-theme="dark"] .app-shell,
+:root[data-theme="dark"] main,
+:root[data-theme="dark"] .bg-background,
+:root[data-theme="dark"] [class*="bg-background"],
+:root[data-theme="dark"] .bg-surface,
+:root[data-theme="dark"] [class*="bg-surface"] {
+	background-color: var(--ss-bg) !important;
+	color: var(--ss-text) !important;
+}
+
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] .header,
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .app-header {
+	background-color: rgba(0, 0, 0, 0.92) !important;
+	color: var(--ss-text) !important;
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3,
+:root[data-theme="dark"] h4,
+:root[data-theme="dark"] .text-primary,
+:root[data-theme="dark"] [class*="text-primary"],
+:root[data-theme="dark"] .brand,
+:root[data-theme="dark"] .hero-title,
+:root[data-theme="dark"] .page-title,
+:root[data-theme="dark"] .setting-title,
+:root[data-theme="dark"] .row-title,
+:root[data-theme="dark"] .plant-title,
+:root[data-theme="dark"] .history-title,
+:root[data-theme="dark"] .device-title {
+	color: var(--ss-primary) !important;
+}
+
+:root[data-theme="dark"] p,
+:root[data-theme="dark"] .hero-copy,
+:root[data-theme="dark"] .page-copy,
+:root[data-theme="dark"] .setting-copy,
+:root[data-theme="dark"] .row-sub,
+:root[data-theme="dark"] .location,
+:root[data-theme="dark"] .history-warning,
+:root[data-theme="dark"] .warning-box,
+:root[data-theme="dark"] .device-state {
+	color: var(--ss-muted) !important;
+}
+
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .featured-card,
+:root[data-theme="dark"] .history-card,
+:root[data-theme="dark"] .empty-card,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .form-card,
+:root[data-theme="dark"] .favorite-panel,
+:root[data-theme="dark"] .settings-panel,
+:root[data-theme="dark"] .manual-card,
+:root[data-theme="dark"] .device-summary,
+:root[data-theme="dark"] .summary-item,
+:root[data-theme="dark"] .insights,
+:root[data-theme="dark"] .favorite-choice,
+:root[data-theme="dark"] .ss-notification-panel,
+:root[data-theme="dark"] #chat-panel {
+	background: var(--ss-surface) !important;
+	border-color: var(--ss-line) !important;
+	color: var(--ss-text) !important;
+	box-shadow: 0 16px 44px var(--ss-shadow) !important;
+}
+
+:root[data-theme="dark"] .bg-primary,
+:root[data-theme="dark"] [class*="bg-primary"],
+:root[data-theme="dark"] .primary-btn,
+:root[data-theme="dark"] .action-btn,
+:root[data-theme="dark"] .settings-save,
+:root[data-theme="dark"] .favorite-save,
+:root[data-theme="dark"] .filter-btn.active,
+:root[data-theme="dark"] .btn-sprout {
+	background-color: #0b3d29 !important;
+	color: #e7f5ea !important;
+}
+
+:root[data-theme="dark"] .bg-primary-container,
+:root[data-theme="dark"] [class*="bg-primary-container"],
+:root[data-theme="dark"] .logo,
+:root[data-theme="dark"] .icon-chip,
+:root[data-theme="dark"] .brand-mark,
+:root[data-theme="dark"] .logo-circle,
+:root[data-theme="dark"] .ss-notification-dot {
+	background-color: #0b3d29 !important;
+	color: #d8f5de !important;
+	border-color: var(--ss-line) !important;
+}
+
+:root[data-theme="dark"] .bg-secondary-fixed,
+:root[data-theme="dark"] [class*="bg-secondary-fixed"],
+:root[data-theme="dark"] .filter-btn,
+:root[data-theme="dark"] .back-btn,
+:root[data-theme="dark"] .dummy-btn,
+:root[data-theme="dark"] .segmented,
+:root[data-theme="dark"] .language-select,
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea {
+	background-color: var(--ss-surface-soft) !important;
+	border-color: var(--ss-line) !important;
+	color: var(--ss-text) !important;
+}
+
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder {
+	color: #789180 !important;
+}
+
+:root[data-theme="dark"] .border-outline-variant\/30,
+:root[data-theme="dark"] .border-outline-variant\/40,
+:root[data-theme="dark"] .border-outline-variant\/50,
+:root[data-theme="dark"] .border-outline-variant\/60,
+:root[data-theme="dark"] .border-outline-variant\/70,
+:root[data-theme="dark"] [class*="border-outline-variant"] {
+	border-color: var(--ss-line) !important;
+}
+
+:root[data-theme="dark"] .shadow-sm,
+:root[data-theme="dark"] .shadow-md,
+:root[data-theme="dark"] .shadow-lg,
+:root[data-theme="dark"] .shadow-xl,
+:root[data-theme="dark"] .shadow-2xl {
+	box-shadow: 0 14px 40px var(--ss-shadow) !important;
+}
+
+:root[data-theme="dark"] .modal,
+:root[data-theme="dark"] .settings-modal,
+:root[data-theme="dark"] .favorite-modal,
+:root[data-theme="dark"] .camera-modal,
+:root[data-theme="dark"] #camera-modal,
+:root[data-theme="dark"] #light-modal,
+:root[data-theme="dark"] #pot-modal {
+	background-color: rgba(0, 0, 0, 0.88) !important;
+}
+
+:root[data-theme="dark"] .toast,
+:root[data-theme="dark"] .device-toast,
+:root[data-theme="dark"] .scan-result,
+:root[data-theme="dark"] #scan-result {
+	background: #0b3d29 !important;
+	border-color: var(--ss-line) !important;
+	color: #e7f5ea !important;
+}
+
+:root[data-theme="dark"] .error-alert,
+:root[data-theme="dark"] #scan-error,
+:root[data-theme="dark"] .bg-red-50\/60,
+:root[data-theme="dark"] .bg-red-50\/50,
+:root[data-theme="dark"] .bg-error\/10 {
+	background: var(--ss-danger-bg) !important;
+	border-color: #7a2424 !important;
+	color: var(--ss-danger) !important;
+}
+
+:root[data-theme="dark"] .warning-box,
+:root[data-theme="dark"] .history-warning,
+:root[data-theme="dark"] .favorite-close,
+:root[data-theme="dark"] .manual-step,
+:root[data-theme="dark"] #chat-messages {
+	background: var(--ss-surface-soft) !important;
+	border-color: var(--ss-line) !important;
+}
+
+:root[data-theme="dark"] .app-shell {
+	box-shadow: none !important;
+}
+
+:root[data-theme="dark"] a {
+	color: inherit;
+}
+
+:root[data-theme="dark"] svg circle[stroke="#f0eded"] {
+	stroke: #123b28;
+}
+
